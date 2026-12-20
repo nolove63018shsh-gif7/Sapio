@@ -1,4 +1,4 @@
-readme.md<p align="left"><img src="https://github.com/jonathanklee/Sapio/blob/main/app/src/main/icon.png" width="200"/></p>
+readme.md<p update align="left"><img src="https://github.com/jonathanklee/Sapio/blob/main/app/src/main/icon.png" width="200"/></p>
 
 # Sapio
 
